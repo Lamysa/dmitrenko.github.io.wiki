@@ -42,9 +42,9 @@
 
 #### 1.4.1 [Репозиторий]()
 
-#### 1.4.2 [landing page]()
+#### 1.4.2 [Landing page]()
 
-#### 1.4.3 [пользовательская история (ссылка на issue)](https://github.com/Lamysa/dmitrenko.github.io/issues) 
+#### 1.4.3 [Пользовательская история (ссылка на issue)](https://github.com/Lamysa/dmitrenko.github.io/issues) 
 - Кто (автор): Заказчик МДМ «Space Discovery»
 - Как (роль): Команда разработки
 - Хочу (что): Мобильное приложение доставки продуктов
